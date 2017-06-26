@@ -15,6 +15,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 * [[Server Requirements | server-requirements]]
 * [[User Interface Requirements | User-Interface-Requirements]]
 * [[Content Placement and Text Requirements | Content-Placement-and-Text-Requirements]]
+* [[Accessibility Requirements | Accessibility-Requirements]]
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
