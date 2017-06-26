@@ -12,4 +12,4 @@ Before we can deploy this site, we need to adhere to these accessibility require
 * Images - Use appropriate alt text
 * Media (Audio and Video) - Providing text alternatives makes the audio information accessible to people who are deaf or hard of hearing
 * Color and Contrast - Make sure there is enough color and contrast
-* Navigating your site using a range of tools, such as just the keyboard or a screen reader
+* Navigation -  Able to navigate the site using a range of tools, such as just the keyboard or a screen reader
