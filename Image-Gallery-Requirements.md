@@ -1,4 +1,6 @@
 <b>Requirement Set Name:</b> Image Galleries
+
+
 <b>Description:</b>
 
 In order to achieve a successful deployment of our website, our image gallery must comply with best practices.
