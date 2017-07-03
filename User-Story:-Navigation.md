@@ -1,0 +1,8 @@
+**Story:** As a User Interface Designer, I want create navigation bar , so that I can easily navigate to different pages.
+
+**Estimated Size:** small
+
+**Acceptance Criteria:** 
+
+* Should be able to see a navigation bar displayed on each page.
+* Each button on the navigation bar should be linked to its corresponding page.
