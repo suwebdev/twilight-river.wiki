@@ -1,7 +1,7 @@
-## Requirement Set Name: User Interface Requirements
+**Requirement Set Name:** User Interface Requirements
 
 **Description:**
-Having a global navigation for a user to interact with to move from page to page. A new user will immediately understand that the purpose of the website is about.
+Having a global navigation for a user to interact with to move from page to page. A new user will immediately understand what the purpose of the website is about.
 
 **Requirements:**
 
