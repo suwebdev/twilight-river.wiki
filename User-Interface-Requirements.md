@@ -10,4 +10,4 @@ Having a global navigation for a user to interact with to move from page to page
 * Homepage will display a featured poets and a image gallery.
 * Logo placed top left of navigation bar.
 * Include User log-in functionality placed right of the navigation bar.
-* Will use (font name) for header fonts, and (font name) for paragraph font.
+* Will use (font #1) for header text, and (font #2) for paragraph text.
