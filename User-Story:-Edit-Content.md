@@ -1,6 +1,6 @@
 **Story:** As a website content manager I want to be able to edit page content for poems so that I can update poems. 
 
-**Estimated Size:** Easy
+**Estimated Size:** Small
 
 **Acceptance Criteria:**
 
