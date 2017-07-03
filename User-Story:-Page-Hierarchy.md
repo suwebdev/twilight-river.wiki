@@ -4,6 +4,6 @@
 
 **Acceptance Criteria:**
 
-* All header text <h1>, <h2>, <h3>... uses (font #1).
-* All paragraph text <p> uses (font #2).
-* Font #1 and #2 must not be from the same font family.
+* All header text (font #1).
+* All paragraph text uses (font #2).
+* (Font #1) and (font#2) must not be from the same font family.
