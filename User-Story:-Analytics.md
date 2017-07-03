@@ -5,4 +5,5 @@
 **Acceptance Criteria:**
 
 *Needs to be able to track analytics on Google Analytics
+
 *Needs to be able to add different funnels and goals for tracking analytics.
