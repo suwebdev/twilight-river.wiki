@@ -1,4 +1,5 @@
 **Story:** As a web administrator I want to be able to track user behaviors so that I can improve user experience.
+
 **Estimated Size:** Small
 
 **Acceptance Criteria:**
