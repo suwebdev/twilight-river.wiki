@@ -1,5 +1,5 @@
 
-<b>Story:</b> As a user, I want my images to display and everything to load right away in order to optimize browsing time. 
+<b>Story:</b> As a user, I want my images to load right away in order to optimize browsing time. 
 
 <b>Estimated Size:</b> Medium
 
