@@ -5,4 +5,4 @@
 <b>Acceptance Criteria: </b>
 <ul>
 <li>Users will have the ability to download images directly from the image gallery.</li>
-<li> Users will have the ability to share images on social media.<li>
+<li> Users will have the ability to share images on social media.</li>
