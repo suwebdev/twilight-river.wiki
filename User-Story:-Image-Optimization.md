@@ -1,4 +1,4 @@
-<b>Story:</b> As a user, I would like to have the ability to view high quality images.
+<b>Story:</b> As a user, I'd like to have the ability to view high quality images.
 
 <b>Estimated Size:</b> Medium
 
