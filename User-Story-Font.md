@@ -1,6 +1,6 @@
 **Story:** As a user, I want to be able to change the font of my poem, so that I can give the poem a more personal/elegant feel.
 
-**Estimated size:** Medium
+**Estimated size:** Derek (M) Jamila () Jiun (L) Ryan (L)
 
 **Acceptance Criteria:**
 
