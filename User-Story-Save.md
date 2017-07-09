@@ -1,6 +1,6 @@
 **Story:** As a user, I want to be able to save my favorite poems, so that I can revisit them at a different point in time.
 
-**Estimated size:** Med
+**Estimated size:** Derek (M) Jamila () Jiun (M) Ryan (M)
 
 **Acceptance Criteria:**
 
