@@ -1,7 +1,7 @@
 
 <b>Story:</b> As a user, I want my images to load right away in order to optimize browsing time. 
 
-<b>Estimated Size:</b> Medium
+<b>Estimated Size:</b> Derek (S) Jamila () Jiun (S) Ryan (S)
 
 <b>Acceptance Criteria: </b>
 <ul>
