@@ -1,6 +1,6 @@
 **Story:** As a user Interface Designer, I want to display featured poems on the homepage, so that the purpose of the website is easily distinguishable.
 
-**Estimated Size:** medium
+**Estimated Size:** Derek (S) Jamila () Jiun (S) Ryan (S)
 
 **Acceptance Criteria:**
 
