@@ -1,6 +1,6 @@
 **Story:** As a User Interface Designer, I want to use (font #1) for header text, and (font #2) for paragraph text , so that a page hierarchy is easily determined.
 
-**Estimated Size:** medium
+**Estimated Size:** Derek (S) Jamila () Jiun (S) Ryan (S)
 
 **Acceptance Criteria:**
 
