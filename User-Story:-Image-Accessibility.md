@@ -1,6 +1,6 @@
 <b>Story:</b> As a user, I would like for the images to be accessible for users with disabilities and visual impairments. 
 
-<b>Estimated Size:</b> Medium
+<b>Estimated Size:</b> Derek (S) Jamila () Jiun (S) Ryan (S)
 
 <b>Acceptance Criteria: </b>
 <ul>
