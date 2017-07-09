@@ -1,6 +1,6 @@
 **Story:** As a User Interface Designer, I want create a navigation bar , so that I can easily navigate to different pages.
 
-**Estimated Size:** small
+**Estimated Size:** Derek (S) Jamila () Jiun (S) Ryan (S)
 
 **Acceptance Criteria:** 
 
