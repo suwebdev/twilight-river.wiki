@@ -1,6 +1,6 @@
 **Story:** As a user, I want to be able to sort the poems, so that I can view the poems in a more ordered fashion.
 
-**Estimated size:** Derek (M) Jamila () Jiun (M) Ryan (M)
+**Estimated size:** Derek (M) Jamila (M) Jiun (M) Ryan (M)
 
 **Acceptance Criteria:**
 
