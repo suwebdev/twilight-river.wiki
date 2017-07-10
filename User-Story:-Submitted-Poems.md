@@ -1,6 +1,6 @@
 **Story:** As a website content manager I want to be able to approve submitted poems, so that I can add new content.
 
-**Estimated Size:** Derek (S) Jamila () Jiun (S) Ryan (S)
+**Estimated Size:** Derek (S) Jamila (S) Jiun (S) Ryan (S)
 
 **Acceptance Criteria:**
 
