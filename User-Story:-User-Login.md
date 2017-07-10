@@ -1,6 +1,6 @@
 **Story:** As a Developer, I want to add a register or log-in feature, so that I can view and manage a list of registered users.
 
-**Estimated Size:** Derek (S) Jamila () Jiun (S) Ryan (S)
+**Estimated Size:** Derek (S) Jamila (S) Jiun (S) Ryan (S)
 
 **Acceptance Criteria:**
 
