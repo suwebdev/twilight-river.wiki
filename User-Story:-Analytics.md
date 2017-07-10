@@ -1,6 +1,6 @@
 **Story:** As a web administrator I want to be able to track user behaviors so that I can improve user experience.
 
-**Estimated Size:** Derek (S) Jamila () Jiun (S) Ryan (S)
+**Estimated Size:** Derek (S) Jamila (S) Jiun (S) Ryan (S)
 
 **Acceptance Criteria:**
 
