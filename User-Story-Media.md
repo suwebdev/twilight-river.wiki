@@ -1,6 +1,6 @@
 **Story:** As a user, I want to be able to insert media into my posts, so that viewers can use audio and visual extras to enhance their experience.
 
-**Estimated size:** Derek (S) Jamila () Jiun (S) Ryan (S)
+**Estimated size:** Derek (S) Jamila (S) Jiun (S) Ryan (S)
 
 **Acceptance Criteria:**
 
