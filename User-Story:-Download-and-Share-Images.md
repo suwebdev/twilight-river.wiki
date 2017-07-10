@@ -1,6 +1,6 @@
 <b>Story:</b> As a user, I would like to have the ability to download images from the image gallery. 
 
-<b>Estimated Size:</b> Derek (S) Jamila () Jiun (M) Ryan (S)
+<b>Estimated Size:</b> Derek (S) Jamila (S) Jiun (M) Ryan (S)
 
 <b>Acceptance Criteria: </b>
 <ul>
